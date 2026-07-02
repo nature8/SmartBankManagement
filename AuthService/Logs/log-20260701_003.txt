@@ -1,0 +1,12 @@
+2026-07-01 00:19:46.196 +05:30 [INF] User profile is available. Using 'C:\Users\tailorpr\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-01 00:19:46.460 +05:30 [INF] Now listening on: http://localhost:5164
+2026-07-01 00:19:46.473 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-01 00:19:46.483 +05:30 [INF] Hosting environment: Development
+2026-07-01 00:19:46.493 +05:30 [INF] Content root path: C:\My Folder\SmartBank\authservice
+2026-07-01 00:21:02.973 +05:30 [INF] Application is shutting down...
+2026-07-01 09:27:30.907 +05:30 [INF] User profile is available. Using 'C:\Users\tailorpr\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-01 09:27:31.063 +05:30 [INF] Now listening on: http://localhost:5164
+2026-07-01 09:27:31.068 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-01 09:27:31.071 +05:30 [INF] Hosting environment: Development
+2026-07-01 09:27:31.074 +05:30 [INF] Content root path: C:\My Folder\SmartBank\authservice
+2026-07-01 12:51:17.047 +05:30 [INF] Application is shutting down...

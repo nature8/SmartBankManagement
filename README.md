@@ -1,1 +1,1 @@
-# SmartBankManagement
+# SmartBank

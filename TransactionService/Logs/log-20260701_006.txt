@@ -1,0 +1,45 @@
+2026-07-01 16:45:03.471 +05:30 [INF] Now listening on: http://localhost:5239
+2026-07-01 16:45:03.518 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-01 16:45:03.522 +05:30 [INF] Hosting environment: Development
+2026-07-01 16:45:03.526 +05:30 [INF] Content root path: C:\My Folder\SmartBank\TransactionService
+2026-07-01 16:47:21.107 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5239/api/transaction/deposit - application/json 45
+2026-07-01 16:47:21.227 +05:30 [INF] Executing endpoint 'SmartBank.TransactionService.Controllers.TransactionController.Deposit (TransactionService)'
+2026-07-01 16:47:21.302 +05:30 [INF] Route matched with {action = "Deposit", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Deposit(SmartBank.TransactionService.DTOs.DepositDto) on controller SmartBank.TransactionService.Controllers.TransactionController (TransactionService).
+2026-07-01 16:47:22.566 +05:30 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'Transaction'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-07-01 16:47:24.022 +05:30 [INF] Executed DbCommand (123ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int32), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Transactions] ([AccountId], [Amount], [CreatedAt], [DestinationAccountId], [Type])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-01 16:47:24.461 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-07-01 16:47:24.486 +05:30 [INF] Executed action SmartBank.TransactionService.Controllers.TransactionController.Deposit (TransactionService) in 3151.2753ms
+2026-07-01 16:47:24.499 +05:30 [INF] Executed endpoint 'SmartBank.TransactionService.Controllers.TransactionController.Deposit (TransactionService)'
+2026-07-01 16:47:24.523 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5239/api/transaction/deposit - 200 null text/plain; charset=utf-8 3420.0969ms
+2026-07-01 16:49:54.067 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5239/api/transaction/withdraw - application/json 44
+2026-07-01 16:49:54.083 +05:30 [INF] Executing endpoint 'SmartBank.TransactionService.Controllers.TransactionController.Withdraw (TransactionService)'
+2026-07-01 16:49:54.106 +05:30 [INF] Route matched with {action = "Withdraw", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Withdraw(SmartBank.TransactionService.DTOs.WithdrawDto) on controller SmartBank.TransactionService.Controllers.TransactionController (TransactionService).
+2026-07-01 16:49:54.302 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int32), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Transactions] ([AccountId], [Amount], [CreatedAt], [DestinationAccountId], [Type])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-01 16:49:54.557 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-07-01 16:49:54.575 +05:30 [INF] Executed action SmartBank.TransactionService.Controllers.TransactionController.Withdraw (TransactionService) in 463.0603ms
+2026-07-01 16:49:54.593 +05:30 [INF] Executed endpoint 'SmartBank.TransactionService.Controllers.TransactionController.Withdraw (TransactionService)'
+2026-07-01 16:49:54.607 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5239/api/transaction/withdraw - 200 null text/plain; charset=utf-8 542.0045ms
+2026-07-01 16:50:16.133 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5239/api/transaction/transfer - application/json 71
+2026-07-01 16:50:16.144 +05:30 [INF] Executing endpoint 'SmartBank.TransactionService.Controllers.TransactionController.Transfer (TransactionService)'
+2026-07-01 16:50:16.166 +05:30 [INF] Route matched with {action = "Transfer", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Transfer(SmartBank.TransactionService.DTOs.TransferDto) on controller SmartBank.TransactionService.Controllers.TransactionController (TransactionService).
+2026-07-01 16:50:16.246 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int32), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Transactions] ([AccountId], [Amount], [CreatedAt], [DestinationAccountId], [Type])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-01 16:50:16.373 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-07-01 16:50:16.380 +05:30 [INF] Executed action SmartBank.TransactionService.Controllers.TransactionController.Transfer (TransactionService) in 195.836ms
+2026-07-01 16:50:16.389 +05:30 [INF] Executed endpoint 'SmartBank.TransactionService.Controllers.TransactionController.Transfer (TransactionService)'
+2026-07-01 16:50:16.398 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5239/api/transaction/transfer - 200 null text/plain; charset=utf-8 264.9016ms
+2026-07-01 16:52:00.851 +05:30 [INF] Application is shutting down...

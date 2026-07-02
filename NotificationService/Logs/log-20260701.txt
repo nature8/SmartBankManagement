@@ -1,0 +1,5 @@
+2026-07-01 00:18:45.423 +05:30 [INF] Now listening on: http://localhost:5052
+2026-07-01 00:18:45.587 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-01 00:18:45.602 +05:30 [INF] Hosting environment: Development
+2026-07-01 00:18:45.616 +05:30 [INF] Content root path: C:\My Folder\SmartBank\NotificationService
+2026-07-01 00:19:08.910 +05:30 [INF] Application is shutting down...

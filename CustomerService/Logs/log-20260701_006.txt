@@ -1,0 +1,21 @@
+2026-07-01 16:40:17.530 +05:30 [INF] Now listening on: http://localhost:5250
+2026-07-01 16:40:17.578 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-01 16:40:17.581 +05:30 [INF] Hosting environment: Development
+2026-07-01 16:40:17.584 +05:30 [INF] Content root path: C:\My Folder\SmartBank\CustomerService
+2026-07-01 16:45:27.198 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/index.html - null null
+2026-07-01 16:45:27.460 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/index.html - 200 null text/html;charset=utf-8 266.7949ms
+2026-07-01 16:45:27.508 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/index.css - null null
+2026-07-01 16:45:27.508 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-bundle.js - null null
+2026-07-01 16:45:27.508 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui.css - null null
+2026-07-01 16:45:27.508 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-01 16:45:27.508 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/index.js - null null
+2026-07-01 16:45:27.626 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/index.js - 200 null application/javascript;charset=utf-8 118.0216ms
+2026-07-01 16:45:27.633 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui.css - 304 null null 126.2129ms
+2026-07-01 16:45:27.633 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-standalone-preset.js - 304 null null 126.3618ms
+2026-07-01 16:45:27.633 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/index.css - 304 null null 126.364ms
+2026-07-01 16:45:27.633 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-bundle.js - 304 null null 126.4321ms
+2026-07-01 16:45:27.784 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/v1/swagger.json - null null
+2026-07-01 16:45:27.800 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/favicon-32x32.png - null null
+2026-07-01 16:45:27.818 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/favicon-32x32.png - 304 null null 19.0119ms
+2026-07-01 16:45:28.080 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 296.2057ms
+2026-07-01 16:51:57.166 +05:30 [INF] Application is shutting down...

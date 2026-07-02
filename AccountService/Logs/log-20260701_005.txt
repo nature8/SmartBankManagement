@@ -1,0 +1,26 @@
+2026-07-01 16:41:15.902 +05:30 [INF] Now listening on: http://localhost:5273
+2026-07-01 16:41:15.965 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-01 16:41:15.967 +05:30 [INF] Hosting environment: Development
+2026-07-01 16:41:15.968 +05:30 [INF] Content root path: C:\My Folder\SmartBank\AccountService
+2026-07-01 16:47:25.361 +05:30 [WRN] No store type was specified for the decimal property 'Balance' on entity type 'Account'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-07-01 16:47:26.772 +05:30 [INF] Executed DbCommand (116ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AccountId], [a].[AccountNumber], [a].[AccountType], [a].[Balance], [a].[ClosedAt], [a].[CreatedAt], [a].[CustomerId], [a].[IsActive]
+FROM [Accounts] AS [a]
+WHERE [a].[AccountId] = @id
+2026-07-01 16:47:27.186 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Int32), @p6='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Accounts] SET [AccountNumber] = @p0, [AccountType] = @p1, [Balance] = @p2, [ClosedAt] = @p3, [CreatedAt] = @p4, [CustomerId] = @p5, [IsActive] = @p6
+OUTPUT 1
+WHERE [AccountId] = @p7;
+2026-07-01 16:49:54.535 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AccountId], [a].[AccountNumber], [a].[AccountType], [a].[Balance], [a].[ClosedAt], [a].[CreatedAt], [a].[CustomerId], [a].[IsActive]
+FROM [Accounts] AS [a]
+WHERE [a].[AccountId] = @id
+2026-07-01 16:49:54.576 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Int32), @p6='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Accounts] SET [AccountNumber] = @p0, [AccountType] = @p1, [Balance] = @p2, [ClosedAt] = @p3, [CreatedAt] = @p4, [CustomerId] = @p5, [IsActive] = @p6
+OUTPUT 1
+WHERE [AccountId] = @p7;
+2026-07-01 16:51:58.956 +05:30 [INF] Application is shutting down...
